@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef } from 'react'
 import './Hero.css'
-import Navbar from './Navbar'
+// import Navbar from './Navbar'
 import { motion } from 'framer-motion'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -60,7 +60,7 @@ const Hero = () => {
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
-          <Navbar />
+          {/* <Navbar /> */}
         </motion.div>
 
         <div className="hero-content">
